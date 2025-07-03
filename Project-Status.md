@@ -4,8 +4,8 @@
 
 ### Issues por Estado
 - **Total:** 11
-- **Abiertos:** 5
-- **Cerrados:** 6
+- **Abiertos:** 4
+- **Cerrados:** 7
 
 ### Issues por Etiqueta
 
